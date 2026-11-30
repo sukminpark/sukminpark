@@ -1,6 +1,6 @@
 ## 프렙리드 (PrepRead)
 
-**[프렙리드 PrepRead - AI Reading Lesson Planner for Teachers](https://prepread.sgcorp.app/)**는 고등학교 영어 교사가 영어 지문 하나로 읽기 전·중·후 3단계 독해 수업안을 만들고, 편집·출력하며, 형성평가까지 진행할 수 있는 웹 도구입니다.
+[**프렙리드 PrepRead - AI Reading Lesson Planner for Teachers**](https://prepread.sgcorp.app/)는 고등학교 영어 교사가 영어 지문 하나로 읽기 전·중·후 3단계 독해 수업안을 만들고, 편집·출력하며, 형성평가까지 진행할 수 있는 웹 도구입니다.
 
 - **서비스 바로가기**: [https://prepread.sgcorp.app/](https://prepread.sgcorp.app/)
 - **로그인 없이 체험하기**: [샘플 수업안 보기](https://prepread.sgcorp.app/sample)
